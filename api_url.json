@@ -1,5 +1,5 @@
 {
-    "url":  "https://api.trycloudflare.com",
-    "updated":  "2026-12-04T07:15:47+03:00",
+    "url":  "https://caution-seeks-bride-providence.trycloudflare.com",
+    "updated":  "2026-12-04T07:25:16+03:00",
     "note":  "Auto-updated by start_server.ps1. Dynamic cloudflared tunnel URL; clients fetch no-cache."
 }
