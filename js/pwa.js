@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://consciousness-syracuse-chains-presented.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://solar-groove-advert-wednesday.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
