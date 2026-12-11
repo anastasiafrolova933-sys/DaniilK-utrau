@@ -1,5 +1,5 @@
 {
-    "url":  "https://victor-raising-corpus-always.trycloudflare.com",
-    "updated":  "2026-12-11T06:00:10+03:00",
+    "url":  "https://api.trycloudflare.com",
+    "updated":  "2026-12-11T11:55:44+03:00",
     "note":  "Auto-updated by start_server.ps1. Dynamic cloudflared tunnel URL; clients fetch no-cache."
 }
