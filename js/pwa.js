@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://workout-none-safer-shirt.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://victor-raising-corpus-always.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
