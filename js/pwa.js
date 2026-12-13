@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://investigators-shelf-jersey-perspectives.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://automation-diploma-olive-above.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
