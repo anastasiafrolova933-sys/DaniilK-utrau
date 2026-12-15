@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://field-parent-supporters-north.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://rebel-immigration-resource-sought.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
