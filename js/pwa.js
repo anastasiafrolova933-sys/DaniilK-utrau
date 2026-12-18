@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://radical-seeks-lighting-foam.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://dating-fine-remaining-tide.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
