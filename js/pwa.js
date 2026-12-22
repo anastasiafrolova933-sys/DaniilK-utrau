@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://knitting-year-virginia-liable.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://inches-trends-sterling-intervention.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
