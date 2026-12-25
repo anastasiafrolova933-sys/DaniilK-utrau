@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://scheduling-arising-commons-northeast.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://tier-shipments-cream-starts.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
