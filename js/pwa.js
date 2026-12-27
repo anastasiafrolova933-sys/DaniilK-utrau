@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://minus-aspects-cingular-dec.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://driver-red-indexes-beginning.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
