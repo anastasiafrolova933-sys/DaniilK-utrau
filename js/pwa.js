@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://heart-mature-industries-complimentary.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://eds-activists-wilson-stanley.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
