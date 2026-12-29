@@ -6,7 +6,7 @@
 (function (global) {
   'use strict';
   var SW_PATH = 'sw.js';
-  var DEFAULT_SERVER = 'https://broadcast-antiques-sustained-composition.trycloudflare.com';
+  var DEFAULT_SERVER = 'https://refinance-warehouse-depending-burst.trycloudflare.com';
   var serverUrl = null;
   var vapidKey = null;
   var installPrompt = null;
